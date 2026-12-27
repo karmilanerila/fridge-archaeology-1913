@@ -1,6 +1,12 @@
+"""Write the fridge's one-line complaint to /output/entry.txt."""
+
 import os
 
-LINE = "Every Sunday you meal-prep five identical chicken boxes labelled Monday to Friday, eat Monday, and abandon Tuesday through Friday for me to raise into archaeology."
+LINE = (
+    "Every Sunday you meal-prep five identical chicken boxes labelled "
+    "Monday to Friday, eat Monday, and abandon Tuesday through Friday "
+    "for me to raise into archaeology."
+)
 
 
 def main():
